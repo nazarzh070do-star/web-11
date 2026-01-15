@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>lab1_3 — Жеребецький Назар</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Завдання 3</h1>
+        <p>Площа і периметр правильного n-кутника</p>
+    </div>
+
+    <div class="card">
+        <h2>Результати</h2>
+        <div id="output" class="output"></div>
+    </div>
+</div>
+
+<script>
+    let n = 8;          // кількість сторін
+    let R = 10;         // радіус описаного кола
+
+    let side = 2 * R * Math.sin(Math.PI / n);
+    let perimeter = side * n;
+    let area = (n * R * R * Math.sin(2 * Math.PI / n)) / 2;
+
+    document.getElementById("output").textContent =
+        "n = " + n + " (кількість сторін)\n" +
+        "R = " + R + " (радіус)\n\n" +
+        "Довжина сторони = " + side.toFixed(4) + "\n" +
+        "Периметр = " + perimeter.toFixed(4) + "\n" +
+        "Площа = " + area.toFixed(4);
+</script>
+
+</body>
+</html>

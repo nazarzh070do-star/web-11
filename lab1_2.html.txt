@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>lab1_2 — Жеребецький Назар</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Завдання 2</h1>
+        <p>Арифметичні вирази</p>
+    </div>
+
+    <div class="card">
+        <h2>Результати обчислень</h2>
+        <div id="output" class="output"></div>
+    </div>
+</div>
+
+<script>
+    let a = 5;
+    let b = 12;
+
+    let expr1 = Math.sqrt(a * a + b * b);     // гіпотенуза
+    let expr2 = Math.pow(a + b, 2);           // квадрат суми
+    let expr3 = Math.sin(a) + Math.cos(b);    // тригонометрія
+
+    document.getElementById("output").textContent =
+        "a = " + a + ", b = " + b + "\n" +
+        "1) sqrt(a² + b²) = " + expr1.toFixed(4) + "\n" +
+        "2) (a + b)² = " + expr2 + "\n" +
+        "3) sin(a) + cos(b) = " + expr3.toFixed(4);
+</script>
+
+</body>
+</html>

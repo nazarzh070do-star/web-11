@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>lab1_1 — Жеребецький Назар</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Завдання 1</h1>
+        <p>Робота з діалоговими вікнами</p>
+    </div>
+
+    <div class="card">
+        <h2>Результат</h2>
+        <div id="output" class="output"></div>
+    </div>
+</div>
+
+<script>
+    let name = prompt("Як тебе звати?");
+    let number = prompt("Введи своє улюблене число:");
+
+    let doubled = Number(number) * 2;
+
+    document.getElementById("output").textContent =
+        "Привіт, " + name + "!\n" +
+        "Твоє число: " + number + "\n" +
+        "Подвоєне число: " + doubled;
+</script>
+
+</body>
+</html>

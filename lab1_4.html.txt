@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>lab1_4 — Жеребецький Назар</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Завдання 4</h1>
+        <p>Формування сторінки через document.write()</p>
+    </div>
+
+    <div class="card">
+        <h2>Інформація, виведена через write:</h2>
+    </div>
+</div>
+
+<script>
+    document.write("<h2 style='color:#38bdf8; text-align:center;'>Моя динамічна сторінка</h2>");
+    document.write("<p style='text-align:center;'>Студент: Жеребецький Назар</p>");
+    document.write("<p style='text-align:center;'>Дата: " + new Date().toLocaleString("uk-UA") + "</p>");
+    document.write("<p style='text-align:center;'>Цю сторінку згенеровано методом <b>document.write()</b>.</p>");
+</script>
+
+</body>
+</html>

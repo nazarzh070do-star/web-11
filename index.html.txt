@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна №11 — Жеребецький Назар</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>Лабораторна робота №11</h1>
+        <p>Тема: Знайомство з JavaScript</p>
+        <p>Студент: Жеребецький Назар Михайлович, група ______</p>
+    </div>
+
+    <div class="card">
+        <h2>Список завдань</h2>
+
+        <p><a class="btn" href="lab1_1.html" target="_blank">Завдання 1 — діалогові вікна</a></p>
+        <p><a class="btn" href="lab1_2.html" target="_blank">Завдання 2 — арифметичні вирази</a></p>
+        <p><a class="btn" href="lab1_3.html" target="_blank">Завдання 3 — n-кутник</a></p>
+        <p><a class="btn" href="lab1_4.html" target="_blank">Завдання 4 — document.write</a></p>
+    </div>
+</div>
+</body>
+</html>
